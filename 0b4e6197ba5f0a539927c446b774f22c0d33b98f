@@ -17,5 +17,7 @@
   "review_fingerprint": "18a2af432ddf8fbecc63691f023a72f728e14bb20a6dfe4572bc62eee8bb60e4",
   "schema_version": 1,
   "change_id": "I580c301b4361d191d69c243401e923b88fdcd19a",
-  "workbench_started": true
+  "workbench_started": true,
+  "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgQXjYmTKGEXmxARQx98I3gAT/CD\n20VRV4des8ugi2XLIAAAAQY29kZXRyaWFsLXJldmlldwAAAAAAAAAGc2hhNTEyAAAAUwAA\nAAtzc2gtZWQyNTUxOQAAAEDA2LWmjFEdbJ3305Pmk49RsOZei32z0Z8briy5uTE3RN7b8J\nQUp/6+O0HPw6VnZ+9k0foNHWm/4wqlKosT4d4P\n-----END SSH SIGNATURE-----\n",
+  "key_fingerprint": "SHA256:dV3WgmRArTcnqDprsYeze+mQ3lXaVs0wZeXYykhi5A4"
 }
